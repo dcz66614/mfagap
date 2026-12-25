@@ -1,0 +1,564 @@
+{
+ "project": "P075 MfaGap",
+ "fetch_date": "2026-12-24",
+ "n_records": 550,
+ "n_ok": 550,
+ "fetch_errors": [],
+ "frame": {
+  "source": "ecosyste.ms packages API rubygems sort=downloads desc per_page=100 pages1-150",
+  "n": 15000,
+  "sha256": "d8a9f7ca3e00ce64bf0e914f2c1b41bae907349d474143f0f6867bcc654b4f07",
+  "gems_over_180m_in_frame": 319,
+  "rank_15000_downloads": 158303
+ },
+ "counts": {
+  "mandate_covered": 89,
+  "signal_true": 96,
+  "truly_unresolved": 365
+ },
+ "signal_counts": {
+  "absent": 454,
+  "true": 96
+ },
+ "weighted": {
+  "signal_true": {
+   "pct": 10.2,
+   "ci95_fpc": [
+    6.85,
+    13.56
+   ],
+   "per_stratum": [
+    {
+     "stratum": 1,
+     "pop": 100,
+     "n": 100,
+     "k": 41,
+     "pct": 41.0,
+     "wilson95": null
+    },
+    {
+     "stratum": 2,
+     "pop": 900,
+     "n": 150,
+     "k": 26,
+     "pct": 17.33,
+     "wilson95": [
+      12.11,
+      24.19
+     ]
+    },
+    {
+     "stratum": 3,
+     "pop": 4000,
+     "n": 150,
+     "k": 15,
+     "pct": 10.0,
+     "wilson95": [
+      6.15,
+      15.84
+     ]
+    },
+    {
+     "stratum": 4,
+     "pop": 10000,
+     "n": 150,
+     "k": 14,
+     "pct": 9.33,
+     "wilson95": [
+      5.64,
+      15.06
+     ]
+    }
+   ]
+  },
+  "mandate_covered": {
+   "pct": 1.59,
+   "ci95_fpc": [
+    1.24,
+    1.95
+   ],
+   "per_stratum": [
+    {
+     "stratum": 1,
+     "pop": 100,
+     "n": 100,
+     "k": 59,
+     "pct": 59.0,
+     "wilson95": null
+    },
+    {
+     "stratum": 2,
+     "pop": 900,
+     "n": 150,
+     "k": 30,
+     "pct": 20.0,
+     "wilson95": [
+      14.38,
+      27.11
+     ]
+    },
+    {
+     "stratum": 3,
+     "pop": 4000,
+     "n": 150,
+     "k": 0,
+     "pct": 0.0,
+     "wilson95": [
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "stratum": 4,
+     "pop": 10000,
+     "n": 150,
+     "k": 0,
+     "pct": 0.0,
+     "wilson95": [
+      0.0,
+      2.5
+     ]
+    }
+   ]
+  },
+  "truly_unresolved": {
+   "pct": 88.2,
+   "ci95_fpc": [
+    84.84,
+    91.57
+   ],
+   "per_stratum": [
+    {
+     "stratum": 1,
+     "pop": 100,
+     "n": 100,
+     "k": 0,
+     "pct": 0.0,
+     "wilson95": null
+    },
+    {
+     "stratum": 2,
+     "pop": 900,
+     "n": 150,
+     "k": 94,
+     "pct": 62.67,
+     "wilson95": [
+      54.7,
+      70.0
+     ]
+    },
+    {
+     "stratum": 3,
+     "pop": 4000,
+     "n": 150,
+     "k": 135,
+     "pct": 90.0,
+     "wilson95": [
+      84.16,
+      93.85
+     ]
+    },
+    {
+     "stratum": 4,
+     "pop": 10000,
+     "n": 150,
+     "k": 136,
+     "pct": 90.67,
+     "wilson95": [
+      84.94,
+      94.36
+     ]
+    }
+   ]
+  }
+ },
+ "weighted_raw_no_signal": {
+  "pct": 89.8,
+  "ci95_fpc": [
+   86.44,
+   93.15
+  ],
+  "per_stratum": [
+   {
+    "stratum": 1,
+    "pop": 100,
+    "n": 100,
+    "k": 59,
+    "pct": 59.0,
+    "wilson95": null
+   },
+   {
+    "stratum": 2,
+    "pop": 900,
+    "n": 150,
+    "k": 124,
+    "pct": 82.67,
+    "wilson95": [
+     75.81,
+     87.89
+    ]
+   },
+   {
+    "stratum": 3,
+    "pop": 4000,
+    "n": 150,
+    "k": 135,
+    "pct": 90.0,
+    "wilson95": [
+     84.16,
+     93.85
+    ]
+   },
+   {
+    "stratum": 4,
+    "pop": 10000,
+    "n": 150,
+    "k": 136,
+    "pct": 90.67,
+    "wilson95": [
+     84.94,
+     94.36
+    ]
+   }
+  ]
+ },
+ "unweighted": {
+  "signal_true": {
+   "k": 96,
+   "n": 550,
+   "pct": 17.45,
+   "wilson95": [
+    14.51,
+    20.85
+   ]
+  },
+  "mandate_covered": {
+   "k": 89,
+   "n": 550,
+   "pct": 16.18,
+   "wilson95": [
+    13.34,
+    19.49
+   ]
+  },
+  "truly_unresolved": {
+   "k": 365,
+   "n": 550,
+   "pct": 66.36,
+   "wilson95": [
+    62.31,
+    70.19
+   ]
+  }
+ },
+ "unweighted_raw_no_signal": {
+  "k": 454,
+  "n": 550,
+  "pct": 82.55,
+  "wilson95": [
+   79.15,
+   85.49
+  ]
+ },
+ "composition_truly_unresolved": {
+  "by_signal": {
+   "absent": 365
+  },
+  "by_download_band": {
+   "50-180M": 94,
+   "1-10M": 106,
+   "10-50M": 45,
+   "<=1M": 120
+  },
+  "by_latest_version_year": {
+   "2009": 3,
+   "2010": 2,
+   "2011": 4,
+   "2012": 9,
+   "2013": 9,
+   "2014": 14,
+   "2015": 13,
+   "2016": 17,
+   "2017": 18,
+   "2018": 9,
+   "2019": 13,
+   "2020": 16,
+   "2021": 19,
+   "2022": 16,
+   "2023": 19,
+   "2024": 19,
+   "2025": 35,
+   "2026": 130
+  },
+  "by_owner_count": {
+   "0": 48,
+   "1": 191,
+   "2": 56,
+   "3": 31,
+   "4": 15,
+   "5": 11,
+   "6": 6,
+   "7": 1,
+   "8": 2,
+   "10": 2,
+   "14": 1,
+   "32": 1
+  },
+  "metadata_missing": 0
+ },
+ "reconciliation": {
+  "median_rel_diff_pct": 0.0552,
+  "max_rel_diff_pct": 19.408,
+  "mandate_class_disagreements_frame_vs_rubygems": 0
+ },
+ "manual_audit": {
+  "annotator": "single annotator (constructing agent), disclosed",
+  "seed": 7502,
+  "truly_unresolved_audited": 40,
+  "correct": 40,
+  "false_other_cases_in_sample": 0,
+  "note": "No false/other_value signal occurred in the 550 sample, so the false-class audit is vacuous (0 cases); boundary handling is covered by unit tests instead.",
+  "cases": [
+   {
+    "name": "multi_test",
+    "rank": 603,
+    "verdict": "correct",
+    "reason": "metadata empty object; v2.0.0 (2026) still no key; 95.9M below mandate, 3 owners - unresolved correct"
+   },
+   {
+    "name": "charlock_holmes",
+    "rank": 847,
+    "verdict": "correct",
+    "reason": "empty metadata on 0.7.9 (2024); 68.1M, 2 owners; no signal, below threshold"
+   },
+   {
+    "name": "aws-sdk-resourcegroupstaggingapi",
+    "rank": 647,
+    "verdict": "correct",
+    "reason": "metadata only changelog/source URIs; 91.1M, owners API returns 0; absent key, below 180M"
+   },
+   {
+    "name": "swd",
+    "rank": 776,
+    "verdict": "correct",
+    "reason": "empty metadata, single owner, 77.3M, last release 2023; correctly unresolved"
+   },
+   {
+    "name": "fluent-plugin-filter-base64-decode",
+    "rank": 11447,
+    "verdict": "correct",
+    "reason": "2017 release 0.2.0, empty metadata, 274k downloads; absent, far below mandate"
+   },
+   {
+    "name": "typus",
+    "rank": 10917,
+    "verdict": "correct",
+    "reason": "rich URI metadata (6 keys) but no MFA key; 2012 release, 306k; absent not false"
+   },
+   {
+    "name": "jeweler",
+    "rank": 4440,
+    "verdict": "correct",
+    "reason": "empty metadata despite 5 owners; 2.37M, 2018; unresolved correct"
+   },
+   {
+    "name": "onnxruntime",
+    "rank": 3843,
+    "verdict": "correct",
+    "reason": "2026 release 0.11.9 with empty metadata; 3.40M single owner; recent yet no opt-in"
+   },
+   {
+    "name": "puppet-lint-param-types",
+    "rank": 5307,
+    "verdict": "correct",
+    "reason": "empty metadata, 1.59M, 2025 release; absent key verified in raw payload"
+   },
+   {
+    "name": "with_progress",
+    "rank": 11163,
+    "verdict": "correct",
+    "reason": "2014 v1.0.1, empty metadata, 292k; legacy gem, no signal"
+   },
+   {
+    "name": "google-authenticator-rails",
+    "rank": 4292,
+    "verdict": "correct",
+    "reason": "ironically an MFA-related gem; empty metadata, 2.61M, 2024; no rubygems_mfa_required key"
+   },
+   {
+    "name": "fluentd",
+    "rank": 863,
+    "verdict": "correct",
+    "reason": "metadata has 4 URI keys, no MFA key; 66.5M, 10 owners; high-owner absent case"
+   },
+   {
+    "name": "sendgrid-ruby",
+    "rank": 860,
+    "verdict": "correct",
+    "reason": "empty metadata, 66.7M, single owner, 2023; below mandate so unresolved"
+   },
+   {
+    "name": "minitest-around",
+    "rank": 4107,
+    "verdict": "correct",
+    "reason": "empty metadata, 2.92M, 2025-12 release; absent verified"
+   },
+   {
+    "name": "xmldsig",
+    "rank": 2443,
+    "verdict": "correct",
+    "reason": "empty metadata, 9.84M, 2 owners, 2022; no key present"
+   },
+   {
+    "name": "rugged",
+    "rank": 629,
+    "verdict": "correct",
+    "reason": "only msys2_mingw_dependencies metadata key; 92.4M, 8 owners, 2026 release; MFA key absent"
+   },
+   {
+    "name": "yard-activesupport-concern",
+    "rank": 3025,
+    "verdict": "correct",
+    "reason": "0.0.1 from 2015, empty metadata, 6.30M; absent"
+   },
+   {
+    "name": "import_remotecontrol",
+    "rank": 14104,
+    "verdict": "correct",
+    "reason": "2013 release, empty metadata, 179k; absent, single owner"
+   },
+   {
+    "name": "http_connection",
+    "rank": 3962,
+    "verdict": "correct",
+    "reason": "only homepage_uri in metadata; 3.18M, 2013; no MFA key"
+   },
+   {
+    "name": "sequel-snowflake",
+    "rank": 12784,
+    "verdict": "correct",
+    "reason": "empty metadata, 217k, 2025 release; absent verified"
+   },
+   {
+    "name": "jekyll-theme-chirpy",
+    "rank": 7512,
+    "verdict": "correct",
+    "reason": "6 metadata keys incl plugin_type, no MFA key; 701k, 2026; absent not false"
+   },
+   {
+    "name": "danger-swiftlint",
+    "rank": 2157,
+    "verdict": "correct",
+    "reason": "empty metadata, 13.6M, 4 owners, 2026; unresolved correct"
+   },
+   {
+    "name": "activerecord-jdbcmysql-adapter",
+    "rank": 4344,
+    "verdict": "correct",
+    "reason": "empty metadata, 2.50M, 6 owners, 2025; no key"
+   },
+   {
+    "name": "sidekiq-cronitor",
+    "rank": 3668,
+    "verdict": "correct",
+    "reason": "empty metadata, 3.81M, 2 owners, Dec 2026 release; recent, no opt-in"
+   },
+   {
+    "name": "aws-sdk-bedrockagentcorecontrol",
+    "rank": 4179,
+    "verdict": "correct",
+    "reason": "changelog/source URIs only; 2.78M, owners API 0; absent"
+   },
+   {
+    "name": "guard-yard",
+    "rank": 7554,
+    "verdict": "correct",
+    "reason": "empty metadata, 688k, 2017; absent verified"
+   },
+   {
+    "name": "redis-rack",
+    "rank": 439,
+    "verdict": "correct",
+    "reason": "empty metadata at 131M downloads, 5 owners - closest-to-mandate band yet unresolved; below 180M so not dissolved"
+   },
+   {
+    "name": "sigdump",
+    "rank": 833,
+    "verdict": "correct",
+    "reason": "empty metadata, 70.8M, 6 owners, 2023; absent"
+   },
+   {
+    "name": "mercurial-ruby",
+    "rank": 4193,
+    "verdict": "correct",
+    "reason": "empty metadata, 2.75M, 2013; absent"
+   },
+   {
+    "name": "vsphere-automation-appliance",
+    "rank": 10483,
+    "verdict": "correct",
+    "reason": "empty metadata, 332k, 2020; absent, single owner"
+   },
+   {
+    "name": "pronto-eslint_npm",
+    "rank": 3614,
+    "verdict": "correct",
+    "reason": "empty metadata, 3.96M, 2021; absent verified"
+   },
+   {
+    "name": "rodauth-model",
+    "rank": 6867,
+    "verdict": "correct",
+    "reason": "only source_code_uri metadata; 904k, 2026; MFA key absent (auth gem without opt-in)"
+   },
+   {
+    "name": "hubspot-ruby",
+    "rank": 2549,
+    "verdict": "correct",
+    "reason": "only changelog_uri; 8.97M, 3 owners, 2019; absent"
+   },
+   {
+    "name": "vite_plugin_legacy",
+    "rank": 11352,
+    "verdict": "correct",
+    "reason": "changelog/source URIs only; 279k, 2021; absent"
+   },
+   {
+    "name": "aws-sdk-snowdevicemanagement",
+    "rank": 1402,
+    "verdict": "correct",
+    "reason": "URI-only metadata, 34.3M, owners API 0, Dec 2026; absent"
+   },
+   {
+    "name": "aws-sdk-iotdataplane",
+    "rank": 663,
+    "verdict": "correct",
+    "reason": "URI-only metadata, 90.0M, owners API 0; below mandate, unresolved"
+   },
+   {
+    "name": "bulma-rails",
+    "rank": 5905,
+    "verdict": "correct",
+    "reason": "empty metadata, 1.19M, 3 owners, 2025-12; absent"
+   },
+   {
+    "name": "inflecto",
+    "rank": 1355,
+    "verdict": "correct",
+    "reason": "only homepage_uri; 36.1M but latest release 2013 (0.0.2); absent, dormant high-download case"
+   },
+   {
+    "name": "aws-sdk-shield",
+    "rank": 633,
+    "verdict": "correct",
+    "reason": "URI-only metadata, 92.2M, owners API 0, Dec 2026; absent, below 180M"
+   },
+   {
+    "name": "descendants_tracker",
+    "rank": 372,
+    "verdict": "correct",
+    "reason": "empty metadata, 148.6M (nearest mandate in audit), 2 owners, 2014 release; still <=180M so unresolved correct"
+   }
+  ]
+ }
+}

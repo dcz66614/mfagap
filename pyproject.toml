@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="mfa-gap"
+version="0.1.0"
+description="RubyGems MFA-requirement public-signal gap triage"
+requires-python=">=3.9"
+license={text="MIT"}
+[project.scripts]
+mfa-gap="mfa_gap.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+testpaths=["tests"]
+pythonpath=["src"]

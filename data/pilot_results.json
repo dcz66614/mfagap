@@ -1,0 +1,626 @@
+[
+ {
+  "item": {
+   "rank": 51,
+   "name": "mail",
+   "downloads": 810989120,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-07-01T06:23:27.825000Z",
+   "stratum": 1
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 811248202
+ },
+ {
+  "item": {
+   "rank": 96,
+   "name": "simplecov",
+   "downloads": 534807269,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-22T18:24:19.918000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 534813452
+ },
+ {
+  "item": {
+   "rank": 12,
+   "name": "rack",
+   "downloads": 1422321842,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-20T23:14:58.183000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 1422440000
+ },
+ {
+  "item": {
+   "rank": 34,
+   "name": "activemodel",
+   "downloads": 946760113,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-04T02:47:08.471000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 946839487
+ },
+ {
+  "item": {
+   "rank": 98,
+   "name": "rb-fsevent",
+   "downloads": 531803781,
+   "downloads_period": "total",
+   "latest_release_published_at": "2022-08-29T15:16:41.618000Z",
+   "stratum": 1
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 537822219
+ },
+ {
+  "item": {
+   "rank": 22,
+   "name": "rspec-mocks",
+   "downloads": 1245456010,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-06T19:03:54.691000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 1246215577
+ },
+ {
+  "item": {
+   "rank": 40,
+   "name": "actionpack",
+   "downloads": 878635691,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-04T02:47:17.540000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 878624892
+ },
+ {
+  "item": {
+   "rank": 82,
+   "name": "thread_safe",
+   "downloads": 621934668,
+   "downloads_period": "total",
+   "latest_release_published_at": "2017-02-22T19:50:54.397000Z",
+   "stratum": 1
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 621934999
+ },
+ {
+  "item": {
+   "rank": 11,
+   "name": "aws-eventstream",
+   "downloads": 1422708795,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-10-21T19:30:07.447000Z",
+   "stratum": 1
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 1423183779
+ },
+ {
+  "item": {
+   "rank": 45,
+   "name": "rubyzip",
+   "downloads": 837526828,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-21T13:43:53.097000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 837783989
+ },
+ {
+  "item": {
+   "rank": 75,
+   "name": "puma",
+   "downloads": 650509709,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-23T14:47:55.968000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 650678706
+ },
+ {
+  "item": {
+   "rank": 33,
+   "name": "mime-types",
+   "downloads": 957168143,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-29T17:54:11.700000Z",
+   "stratum": 1
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 957173832
+ },
+ {
+  "item": {
+   "rank": 744,
+   "name": "aws-sdk-mediatailor",
+   "downloads": 81675974,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-23T19:46:18.971000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 81694454
+ },
+ {
+  "item": {
+   "rank": 101,
+   "name": "unf",
+   "downloads": 517520246,
+   "downloads_period": "total",
+   "latest_release_published_at": "2024-08-17T16:39:11.649000Z",
+   "stratum": 2
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 517548454
+ },
+ {
+  "item": {
+   "rank": 532,
+   "name": "rubocop-factory_bot",
+   "downloads": 107777991,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-11-12T12:31:59.942000Z",
+   "stratum": 2
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 110218073
+ },
+ {
+  "item": {
+   "rank": 562,
+   "name": "flipper",
+   "downloads": 100358685,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-01T15:47:50.976000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 100366616
+ },
+ {
+  "item": {
+   "rank": 909,
+   "name": "einhorn",
+   "downloads": 61442764,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-08-03T14:29:55.182000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 61598782
+ },
+ {
+  "item": {
+   "rank": 518,
+   "name": "logging",
+   "downloads": 110383018,
+   "downloads_period": "total",
+   "latest_release_published_at": "2024-06-08T21:11:07.191000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 110409484
+ },
+ {
+  "item": {
+   "rank": 193,
+   "name": "sass-rails",
+   "downloads": 302152045,
+   "downloads_period": "total",
+   "latest_release_published_at": "2019-08-16T21:16:20.304000Z",
+   "stratum": 2
+  },
+  "category": "mandate_covered",
+  "signal": "absent",
+  "downloads": 302152287
+ },
+ {
+  "item": {
+   "rank": 349,
+   "name": "commander",
+   "downloads": 162208052,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-08-02T03:51:00.391000Z",
+   "stratum": 2
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 162208406
+ },
+ {
+  "item": {
+   "rank": 704,
+   "name": "hike",
+   "downloads": 87731347,
+   "downloads_period": "total",
+   "latest_release_published_at": "2014-04-25T20:25:56.092000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 87731417
+ },
+ {
+  "item": {
+   "rank": 879,
+   "name": "hitimes",
+   "downloads": 64051666,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-05-22T00:28:02.306000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 64057271
+ },
+ {
+  "item": {
+   "rank": 883,
+   "name": "rack-cache",
+   "downloads": 63651260,
+   "downloads_period": "total",
+   "latest_release_published_at": "2024-04-05T07:25:58.787000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 63656957
+ },
+ {
+  "item": {
+   "rank": 822,
+   "name": "mixlib-config",
+   "downloads": 72240903,
+   "downloads_period": "total",
+   "latest_release_published_at": "2022-06-08T13:42:20.889000Z",
+   "stratum": 2
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 72645432
+ },
+ {
+  "item": {
+   "rank": 1805,
+   "name": "hanami-cli",
+   "downloads": 20756271,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-21T12:45:15.031000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 20759933
+ },
+ {
+  "item": {
+   "rank": 3492,
+   "name": "active_admin_datetimepicker",
+   "downloads": 4326512,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-27T17:36:52.082000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 4388600
+ },
+ {
+  "item": {
+   "rank": 1829,
+   "name": "rack-utf8_sanitizer",
+   "downloads": 20016504,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-12-05T08:35:19.571000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 20223369
+ },
+ {
+  "item": {
+   "rank": 2125,
+   "name": "actionpack-page_caching",
+   "downloads": 14057580,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-07T07:11:17.282000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 14063317
+ },
+ {
+  "item": {
+   "rank": 2619,
+   "name": "logstash-filter-kv",
+   "downloads": 8558363,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-26T18:21:24.604000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 8616524
+ },
+ {
+  "item": {
+   "rank": 3877,
+   "name": "closure-compiler",
+   "downloads": 3321277,
+   "downloads_period": "total",
+   "latest_release_published_at": "2018-05-31T16:27:42.055000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 3323396
+ },
+ {
+  "item": {
+   "rank": 2413,
+   "name": "repost",
+   "downloads": 9905613,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-11-05T15:39:52.032000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 10071527
+ },
+ {
+  "item": {
+   "rank": 2794,
+   "name": "logstash-codec-dots",
+   "downloads": 7434242,
+   "downloads_period": "total",
+   "latest_release_published_at": "2017-11-07T11:35:39.324000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 7447192
+ },
+ {
+  "item": {
+   "rank": 1793,
+   "name": "aws-sdk-privatenetworks",
+   "downloads": 21195967,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-05-20T19:15:04.402000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 21204337
+ },
+ {
+  "item": {
+   "rank": 2863,
+   "name": "houston",
+   "downloads": 7058075,
+   "downloads_period": "total",
+   "latest_release_published_at": "2018-11-21T18:26:08.461000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 7082945
+ },
+ {
+  "item": {
+   "rank": 4140,
+   "name": "yarjuf",
+   "downloads": 2834817,
+   "downloads_period": "total",
+   "latest_release_published_at": "2014-08-06T13:54:17.765000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 2845833
+ },
+ {
+  "item": {
+   "rank": 4913,
+   "name": "prima-twig",
+   "downloads": 1819758,
+   "downloads_period": "total",
+   "latest_release_published_at": "2021-07-28T08:44:22.847000Z",
+   "stratum": 3
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 1820698
+ },
+ {
+  "item": {
+   "rank": 5204,
+   "name": "chef-gyoku",
+   "downloads": 1611744,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-04-23T15:51:01.922000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 1726170
+ },
+ {
+  "item": {
+   "rank": 14691,
+   "name": "rubocop-view_component",
+   "downloads": 164979,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-10-29T15:04:14.732000Z",
+   "stratum": 4
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 178473
+ },
+ {
+  "item": {
+   "rank": 8021,
+   "name": "hash_symbolizer",
+   "downloads": 614672,
+   "downloads_period": "total",
+   "latest_release_published_at": "2012-04-04T17:08:42.181000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 614716
+ },
+ {
+  "item": {
+   "rank": 12412,
+   "name": "active_record-updated_at",
+   "downloads": 231499,
+   "downloads_period": "total",
+   "latest_release_published_at": "2016-11-15T17:45:02.317000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 231678
+ },
+ {
+  "item": {
+   "rank": 8973,
+   "name": "win32-taskscheduler",
+   "downloads": 476234,
+   "downloads_period": "total",
+   "latest_release_published_at": "2019-01-04T19:09:17.764000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 477297
+ },
+ {
+  "item": {
+   "rank": 14452,
+   "name": "acts_as_account",
+   "downloads": 170225,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-02-13T08:56:24.827000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 170623
+ },
+ {
+  "item": {
+   "rank": 9694,
+   "name": "engen",
+   "downloads": 398952,
+   "downloads_period": "total",
+   "latest_release_published_at": "2011-06-03T10:48:49.998000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 398969
+ },
+ {
+  "item": {
+   "rank": 13074,
+   "name": "kbsecret",
+   "downloads": 207397,
+   "downloads_period": "total",
+   "latest_release_published_at": "2019-11-23T02:34:18.112000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 209380
+ },
+ {
+  "item": {
+   "rank": 13913,
+   "name": "socialcast",
+   "downloads": 182736,
+   "downloads_period": "total",
+   "latest_release_published_at": "2017-06-28T20:33:12.922000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 184031
+ },
+ {
+  "item": {
+   "rank": 13435,
+   "name": "getaround_utils",
+   "downloads": 195254,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-08T13:14:09.264000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 196865
+ },
+ {
+  "item": {
+   "rank": 9844,
+   "name": "rumale-evaluation_measure",
+   "downloads": 383286,
+   "downloads_period": "total",
+   "latest_release_published_at": "2026-12-06T04:25:27.188000Z",
+   "stratum": 4
+  },
+  "category": "signal_true",
+  "signal": "true",
+  "downloads": 386044
+ },
+ {
+  "item": {
+   "rank": 7925,
+   "name": "tencentcloud-sdk-sslpod",
+   "downloads": 630756,
+   "downloads_period": "total",
+   "latest_release_published_at": "2025-07-05T16:48:36.692000Z",
+   "stratum": 4
+  },
+  "category": "truly_unresolved",
+  "signal": "absent",
+  "downloads": 634503
+ }
+]

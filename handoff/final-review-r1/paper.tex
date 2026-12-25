@@ -1,0 +1,242 @@
+\documentclass[11pt]{article}
+\usepackage[margin=2.4cm]{geometry}
+\usepackage{graphicx,booktabs,hyperref,amsmath}
+\title{MfaGap: Measuring the Public MFA-Requirement Signal Gap\\among Head RubyGems}
+\author{P075 MfaGap}
+\date{24 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Before installing a gem, a consumer can inspect one public signal about
+push protection: \texttt{metadata.rubygems\_mfa\_required}, a gemspec
+opt-in which, when \texttt{"true"}, requires every owner to have
+multi-factor authentication (MFA) to push. Absence of the signal does
+not imply owners lack MFA: voluntary account-level MFA is invisible,
+and owners of gems with over 180 million cumulative downloads have
+been mandated account-level MFA since 15 August 2022. We therefore
+measure a \emph{public-signal gap} with mandate dissolution: a gem is
+\emph{truly-unresolved} when it carries no MFA-requirement signal and
+its cumulative downloads do not exceed 180M. On a preregistered
+stratified sample of 550 gems from the 15{,}000 most-downloaded
+(census of ranks 1--100; 150 each from 101--1000, 1001--5000 and
+5001--15000; seed 20261224; fetched 24 December 2026), the
+frame-weighted truly-unresolved rate is 88.2\% (stratified
+finite-population-correction 95\% CI 84.8--91.6\%). The raw no-signal
+rate is 89.8\%; mandate-covered no-signal gems are 1.6\% weighted but
+59/100 of the census tier; only 10.2\% weighted carry the signal.
+Every no-signal case in the sample is an absent key (454/550); no
+\texttt{false} or other value occurred. We claim nothing about
+whether individual accounts have MFA.
+\end{abstract}
+
+\section{Introduction}
+Account takeover of a package maintainer is a recognised supply-chain
+attack vector, and registries have responded with MFA mandates for
+popular packages and opt-in per-package requirements. RubyGems
+enforces MFA at account level for owners of gems with more than
+180 million cumulative downloads \cite{blog,guide-cli}, and a gem can
+additionally require MFA of all its owners by releasing a version
+whose gemspec metadata sets \texttt{rubygems\_mfa\_required} to
+\texttt{true} \cite{guide-optin}. The consumer-side question is
+different from the maintainer-side one: standing in front of a
+dependency list, what can an auditor actually \emph{see}? Only the
+metadata field. If it is absent, three very different worlds are
+consistent with the observation: owners voluntarily use MFA (invisible),
+owners are mandated MFA because the gem exceeds 180M downloads
+(dissolved), or neither. Advocacy writing has urged enabling the flag
+everywhere, citing an estimate that 75\% of gems are vulnerable and
+that the 180M threshold covers about 370 gems \cite{thoughtbot}; a
+hand check of 17 gems found flagship gems such as bundler and rake
+without the flag \cite{benhalpern}. Neither is a sampling-frame
+measurement, and the first number in particular invites inflation:
+counting every absent flag as exposure double-counts gems whose
+owners are already mandated.
+
+This paper makes the narrow, checkable version of the claim. We
+preregister definitions, a frame, strata and an audit; dissolve the
+mandate-covered cases out of the headline; split the signal into
+true/absent/false/other; and ship a triage CLI whose exit code follows
+the dissolved definition. The increment over prior advocacy and audit
+scripts is the measurement discipline, not the field itself.
+
+\section{Definitions}
+Signal classes from the latest version's metadata as returned by
+\texttt{rubygems.org/api/v1/gems/\{name\}.json}: \texttt{true} if the
+value is boolean true or the exact string \texttt{"true"} (gemspec
+metadata values are strings, and the guide specifies \texttt{true});
+\texttt{false} for boolean false or \texttt{"false"}; \texttt{absent}
+if the key, or metadata itself, is missing; \texttt{other\_value}
+otherwise (case variants are not credited, because server enforcement
+of variants is unverified). Categories: \emph{signal-true};
+\emph{mandate-covered} (no signal, downloads $>180{,}000{,}000$,
+strict); \emph{truly-unresolved} (no signal, downloads
+$\le 180{,}000{,}000$), the headline; \emph{fetch-error} (including
+404), reported separately and never in the numerator. Downloads for
+classification come from the rubygems.org payload, the enforcing
+registry, not from the frame mirror.
+
+\section{Method}
+\textbf{Frame.} ecosyste.ms packages API, rubygems registry, sorted by
+total downloads descending, \texttt{per\_page=100}, pages 1--150,
+fetched 24 December 2026 with gzip (about 2\,MB per page; larger pages
+were rejected because payloads embed large repository metadata).
+15{,}000 unique names, download order verified monotonic,
+\texttt{downloads\_period=total} throughout, per-page SHA-256 recorded.
+The frame contains 319 gems above 180M downloads; rank 15{,}000 sits
+at 158{,}303 downloads, so no gem outside the frame can exceed the
+mandate threshold, and 319 is the frame-consistent ecosystem count.
+This does not reconcile with the ``about 370'' figure in
+\cite{thoughtbot}; we report the discrepancy rather than adopt either
+number silently.
+
+\textbf{Sample and fetch.} Census ranks 1--100 plus random 150 from
+each of 101--1000, 1001--5000, 5001--15000 (seed 20261224), $n=550$.
+Per gem: the gem payload and the owners endpoint (owner \emph{count}
+only retained; handles and emails deliberately not stored). Request
+starts at least 0.55\,s apart ($\le2$ req/s), HTTP 429 stops the run,
+per-gem cache allows resume, and \texttt{snapshot.jsonl} records raw
+response SHA-256 so every number reproduces offline. Fetch errors:
+0/550.
+
+\textbf{Pilot.} Before freezing, 48 gems (12 per stratum, seed
+20261225): signal-true 12, mandate-covered 6, truly-unresolved 30,
+with a visible gradient. Not degenerate; no protocol revision followed.
+
+\textbf{Estimation.} Frame-weighted rates use stratum population
+shares 100/900/4000/10000 of 15{,}000 with a stratified
+finite-population-correction variance; the census stratum contributes
+zero variance and carries no error bar. Sampled tiers get Wilson
+intervals. Percentages are computed directly from $k/n$. Unweighted
+pooled rates are secondary only, because the census tier is heavily
+over-represented in the sample relative to the frame.
+
+\textbf{Audit and baseline.} A random 40 truly-unresolved gems (seed
+7502) were read case by case against raw metadata, with an independent
+written reason per case in \texttt{summary.json} (single annotator,
+disclosed); 40/40 correct. False/other cases numbered zero, so that
+audit arm is vacuous and boundary behaviour rests on unit tests
+(absent/false/true/string/case variants, exactly-180M boundary,
+missing metadata, 404, 429). No external tool was run: raw no-signal
+is by construction the manifest-field identity check, and we state it
+as such rather than dressing it as a reproduction of the Gemfile audit
+script circulated by \cite{thoughtbot}.
+
+\section{Results}
+Counts: signal-true 96/550, mandate-covered 89/550, truly-unresolved
+365/550. Signal classes: true 96, absent 454, false 0, other 0.
+Table~\ref{tab:main} and Figure~\ref{fig:strata} show the gradient.
+
+\begin{table}[h]\centering
+\begin{tabular}{lcccc}
+\toprule
+ & 1--100 & 101--1000 & 1001--5000 & 5001--15000\\
+ & (census) & ($n{=}150$) & ($n{=}150$) & ($n{=}150$)\\
+\midrule
+signal-true & 41/100 & 26/150 & 15/150 & 14/150\\
+mandate-covered & 59/100 & 30/150 & 0/150 & 0/150\\
+truly-unresolved & 0/100 & 94/150 & 135/150 & 136/150\\
+\bottomrule
+\end{tabular}
+\caption{Category counts by stratum. Census tier has no sampling interval.}
+\label{tab:main}
+\end{table}
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.86\textwidth]{figures/fig1_strata.pdf}
+\caption{Category share by download-rank stratum.}
+\label{fig:strata}
+\end{figure}
+
+Frame-weighted: truly-unresolved \textbf{88.2\%} (FPC 95\% CI
+84.8--91.6\%), raw no-signal 89.8\% (86.4--93.2\%), mandate-covered
+1.6\% (1.2--2.0\%), signal-true 10.2\% (6.9--13.6\%). The unweighted
+truly-unresolved rate, 365/550 $=$ 66.4\%, is far below the weighted
+figure because the sample over-weights the head, where the mandate
+dissolves the gap; quoting the pooled number as an ecosystem rate
+would be a composition error in the opposite direction from the usual
+inflation. Dissolution matters most exactly where downloads
+concentrate: 59 of the top 100 gems (bundler, rake, json, i18n and
+much of the aws-sdk family among them) show no flag yet have mandated
+owners, while below rank 1000 the mandate never applies in-sample.
+
+Composition of the 365 truly-unresolved (Figure~\ref{fig:comp}): all
+absent-key, none explicitly false; download bands $\le$1M: 120,
+1--10M: 106, 10--50M: 45, 50--180M: 94, so a quarter sit in the
+50--180M band just under the mandate line; 165/365 released their
+latest version in 2025--2026, so the gap is not only dormant gems;
+owner counts are 0 for 48 (an owners-API artefact concentrated in
+aws-sdk gems, not interpreted), 1 for 191 and $\ge2$ for 126.
+Frame-vs-registry downloads agree closely (median relative difference
+0.06\%, maximum 19.4\% on a small gem) with zero mandate-class
+disagreements.
+
+\begin{figure}[h]\centering
+\includegraphics[width=0.8\textwidth]{figures/fig2_composition.pdf}
+\caption{Truly-unresolved sample composition by cumulative-download band.}
+\label{fig:comp}
+\end{figure}
+
+\section{Discussion}
+Three readings are supported. First, the opt-in flag is rare outside
+the head: about one gem in ten in the frame carries it, and the rate
+falls from 41\% in the census tier to roughly 9--10\% in the tail
+strata, with no recovery. Second, the mandate is doing real work at
+the head and almost none in the frame as a whole: it dissolves 59\%
+of the top 100 but only 1.6\% of the top 15{,}000 weighted, because
+319 gems exceed the threshold. Third, the absence is uniformly
+\emph{absence}: nobody in the sample sets the flag to false, which
+suggests the field is simply not part of most gemspec templates
+rather than being actively declined---consistent with the Bundler
+template nudge described in \cite{thoughtbot}.
+
+What is not supported: any statement that 88\% of gems, owners or
+accounts lack MFA. Voluntary account MFA is unobservable from the
+registry, trusted publishing may protect some release paths, and the
+owners-API zero-count artefact warns against over-reading auxiliary
+fields. The headline is exact for ``no public signal and no mandate''
+and an upper bound for ``no MFA protection''. Related measurement
+work on provenance attestations finds similarly low consumer-visible
+coverage for RubyGems (9.1\% of 1{,}000 widely used packages)
+\cite{provenance}; the signals differ, but the pattern---registry
+security features existing without consumer-visible adoption---is the
+same. The \texttt{mfa-gap} CLI operationalises the dissolved
+definition for a dependency list: exit 1 exactly when a checked gem
+is truly-unresolved, so mandate-covered flagships do not produce
+false alarms.
+
+\section{Limitations}
+One day, one mirror frame, top 15{,}000 only; downloads are inflated
+by CI and bots and rank is not importance. Only the latest version's
+metadata is read, matching what a consumer sees but not history.
+Single-annotator audit; novelty search targeted, not systematic.
+The 319-vs-370 mandate-count discrepancy and server enforcement of
+case-variant metadata values remain unverified. Ranks beyond 15{,}000
+are unmeasured, though their downloads bound them below the mandate.
+
+\section{Conclusion}
+Measured without inflation, the public MFA-requirement signal is
+missing, and undissolved by the 180M mandate, for an estimated 88.2\%
+(CI 84.8--91.6\%) of the 15{,}000 most-downloaded gems. The fix the
+ecosystem already has---one gemspec line---is adopted by about a
+tenth of the frame. Whether that warrants lowering the mandate
+threshold is a policy question this measurement informs but does not
+settle.
+
+\begin{thebibliography}{9}
+\bibitem{blog} RubyGems Blog. Requiring MFA on popular gem maintainers.
+15 Aug 2022. \url{https://blog.rubygems.org/2022/08/15/requiring-mfa-on-popular-gems.html}
+\bibitem{guide-optin} RubyGems Guides. Setting up multi-factor
+authentication / requiring MFA for your gems.
+\url{https://guides.rubygems.org/mfa-requirement-opt-in/}
+\bibitem{guide-cli} RubyGems Guides. Using multi-factor authentication
+in command line. \url{https://guides.rubygems.org/using-mfa-in-command-line/}
+\bibitem{thoughtbot} thoughtbot. Let's enable MFA for all Ruby gems.
+21 Apr 2026. \url{https://thoughtbot.com/blog/lets-enable-mfa-for-all-ruby-gems}
+\bibitem{benhalpern} DEV Community. My Sandbox Could Only Reach 3
+Package Registries\ldots{} (17-gem hand check, Nov 2026).
+\url{https://community.benhalpern.com/ronin13/my-sandbox-could-only-reach-3-package-registries-for-16-weeks-this-week-it-reached-8-and-one-of-4l06}
+\bibitem{provenance} The Illusion of Provenance: An Empirical Study of
+Package Attestation Across Software Ecosystems. IEEE S\&P 2027
+proceedings listing. \url{https://store.computer.org/csdl/proceedings-article/sp/2027/553600b738/2lvCVsF0cPC}
+\end{thebibliography}
+\end{document}
